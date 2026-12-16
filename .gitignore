@@ -1,0 +1,7 @@
+*.db
+*.log
+*.xlsx
+*.csv
+__pycache__/
+.pytest_cache/
+trang_da_luu/
